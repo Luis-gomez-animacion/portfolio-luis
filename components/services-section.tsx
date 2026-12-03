@@ -97,8 +97,8 @@ export function ServicesSection() {
       description:
         "Edición de video, corrección de color y postproducción en Premiere Pro y DaVinci Resolve. Manejo de proyectos con archivos pesados y entregas en plazos ajustados.",
       image: "/services/edicion-video.png",
-      video: "/videos/postproduccion/secuencia-07.mp4",
-      href: "/servicios/edicion-postproduccion",
+      video: "/services/postproduccion-secuencia-07.mp4",
+      href: "/servicios/postproduccion",
     },
   ]
 

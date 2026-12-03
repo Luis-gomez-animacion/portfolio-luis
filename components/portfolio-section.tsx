@@ -1,4 +1,5 @@
 import { ArrowRight, ExternalLink, Youtube } from "lucide-react"
+import { LazyVideo } from "@/components/lazy-video"
 
 export function PortfolioSection() {
   const projects = [
@@ -52,6 +53,42 @@ export function PortfolioSection() {
       isYoutube: true,
       stats: "+4M Suscriptores",
       video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRUEBA_HORNSTRAOMP_V1_2-sJTqd6vkLPRHSX7nKeX7S2pWoyDr5J.mp4",
+    },
+    {
+      title: "Workshop Blender - Multiversos",
+      description:
+        "Reel promocional del workshop \"Modelado 3D desde cero\" que dicto en el festival Multiversos. Muestra el recorrido del taller: modelado, texturizado, luces y render de un personaje propio, con edición y motion del promo.",
+      tag: "Animación 3D / Promo",
+      role: "Tallerista / Animador 3D / Editor",
+      tools: ["Blender", "After Effects", "Premiere Pro"],
+      year: "2026",
+      bgColor: "bg-[#8B5CF6]",
+      link: "https://www.behance.net/luisanimador",
+      video: "/videos/taller-blender-multiversos.mp4",
+    },
+    {
+      title: "Rumbo - Spot Motion 3D",
+      description:
+        "Spot para una marca ficticia de app de ahorro: tarjeta, celular y una van con palmeras que va sumando dólares hacia el viaje. Composición 3D, animación de UI y cierre de marca.",
+      tag: "Motion 3D / Publicidad",
+      role: "Motion Designer",
+      tools: ["After Effects"],
+      year: "2026",
+      bgColor: "bg-[#2F81F7]",
+      link: "https://www.behance.net/luisanimador",
+      video: "/videos/rumbo-motion3d.mp4",
+    },
+    {
+      title: "El origen de las letras",
+      description:
+        "Serie de motion tipográfico que cuenta cómo nació cada letra: de los signos fenicios al griego y al alfabeto latino. Trazos animados, texturas de piedra y pergamino y diagramas de evolución.",
+      tag: "Motion Graphics / Tipografía",
+      role: "Motion Designer",
+      tools: ["After Effects", "Illustrator"],
+      year: "2026",
+      bgColor: "bg-[#FFC224]",
+      link: "https://www.behance.net/luisanimador",
+      video: "/videos/letras-digamma.mp4",
     },
     {
       title: "Ogilvy - Bimbo",
@@ -239,12 +276,8 @@ export function PortfolioSection() {
                     title={project.title}
                   />
                 ) : project.video ? (
-                  <video
+                  <LazyVideo
                     src={project.video}
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
                     className="w-full h-full object-cover transition-transform duration-500 ease-overshoot group-hover:scale-105"
                   />
                 ) : (

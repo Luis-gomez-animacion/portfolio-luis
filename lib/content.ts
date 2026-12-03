@@ -200,6 +200,50 @@ export const projects: Project[] = [
     behanceEmbed: "113623731",
     isBehance: true,
   },
+  {
+    slug: "taller-blender",
+    title: "Workshop Blender — Multiversos",
+    description:
+      "Reel del workshop \"Modelado 3D desde cero\" que dicto en el festival Multiversos: modelado, texturizado, luces y render de un personaje propio.",
+    tag: "Animación 3D / Promo",
+    role: "Tallerista / Animador 3D / Editor",
+    tools: ["Blender", "After Effects", "Premiere Pro"],
+    year: "2026",
+    video: "/videos/taller-blender-multiversos.mp4",
+  },
+  {
+    slug: "rumbo",
+    title: "Rumbo — Spot 3D",
+    description:
+      "Spot para una marca ficticia de ahorro: tarjeta, celular y una van con palmeras que suma dólares hacia el viaje.",
+    tag: "Motion 3D",
+    role: "Motion Designer",
+    tools: ["After Effects"],
+    year: "2026",
+    video: "/videos/rumbo-motion3d.mp4",
+  },
+  {
+    slug: "letras-digamma",
+    title: "El origen de las letras — F",
+    description:
+      "Motion tipográfico: del waw fenicio a la digamma griega y la F latina, con diagrama de evolución animado.",
+    tag: "Motion Tipográfico",
+    role: "Motion Designer",
+    tools: ["After Effects", "Illustrator"],
+    year: "2026",
+    video: "/videos/letras-digamma.mp4",
+  },
+  {
+    slug: "letras-zeta",
+    title: "El origen de las letras — Z",
+    description:
+      "Motion tipográfico: el recorrido de la zeta hasta cerrar el alfabeto latino, entre texturas de piedra y pergamino.",
+    tag: "Motion Tipográfico",
+    role: "Motion Designer",
+    tools: ["After Effects", "Illustrator"],
+    year: "2026",
+    video: "/videos/letras-zeta.mp4",
+  },
 ]
 
 export const services: Service[] = [
@@ -227,7 +271,7 @@ export const services: Service[] = [
     accent: "#6366F1",
     titleFg: "#f3efe3",
     cta: "¿Un proyecto de animación 3D?",
-    projectSlugs: ["coloso", "dioramas", "hornstromp"],
+    projectSlugs: ["coloso", "dioramas", "hornstromp", "taller-blender"],
   },
   {
     slug: "motion-graphics",
@@ -235,12 +279,12 @@ export const services: Service[] = [
     description:
       "Gráficos en movimiento para marca, publicidad y redes. Piezas que tienen que pegar rápido y sostener una identidad.",
     image: "/services/motion-graphics.png",
-    video: "/videos/Fundacion trauma_ central_V1.mp4",
+    video: "/videos/fundacion-trauma-central.mp4",
     bgColor: "bg-[#2F81F7]",
     accent: "#2F81F7",
     titleFg: "#f3efe3",
     cta: "¿Un proyecto de motion?",
-    projectSlugs: ["ogilvy-bimbo", "8-agency", "flocsy", "openshow-fuxia", "vertical-fuxia"],
+    projectSlugs: ["ogilvy-bimbo", "8-agency", "flocsy", "openshow-fuxia", "vertical-fuxia", "rumbo", "letras-digamma", "letras-zeta"],
   },
   {
     slug: "postproduccion",

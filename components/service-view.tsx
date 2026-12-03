@@ -1,5 +1,6 @@
 import { ArrowLeft, ArrowRight, Mail, Youtube } from "lucide-react"
 import Link from "next/link"
+import { LazyVideo } from "@/components/lazy-video"
 
 import { Button } from "@/components/ui/button"
 import { Footer } from "@/components/footer"
@@ -23,15 +24,7 @@ function ProjectMedia({ project }: { project: Project }) {
 
   if (project.video) {
     return (
-      <video
-        src={project.video}
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="metadata"
-        className="h-full w-full object-cover"
-      />
+      <LazyVideo src={project.video} className="h-full w-full object-cover" />
     )
   }
 
