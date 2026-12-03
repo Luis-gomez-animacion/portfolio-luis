@@ -6,6 +6,7 @@ import Image from "next/image"
 import Link from "next/link"
 
 import { Button } from "@/components/ui/button"
+import { LazyVideo } from "@/components/lazy-video"
 import { services } from "@/lib/content"
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap"
 
@@ -67,14 +68,9 @@ export function SkillsSection() {
                   className={`${skill.bgColor} relative aspect-[16/10] overflow-hidden border-b-[3px] border-foreground`}
                 >
                   {skill.video ? (
-                    <video
+                    <LazyVideo
                       src={skill.video}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      preload="metadata"
-                      aria-hidden="true"
+                      eager
                       className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
                     />
                   ) : (

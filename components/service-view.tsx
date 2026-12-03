@@ -179,6 +179,45 @@ export function ServiceView({ service }: { service: Service }) {
             ))}
           </div>
 
+          {service.more && service.more.length > 0 && (
+            <section className="mt-14" aria-label="Más trabajos en Behance">
+              <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+                <h2 className="text-[32px] leading-[36px] md:text-[44px] md:leading-[46px]">
+                  Más trabajos{" "}
+                  <span className="inline-block bg-[#1769FF] px-3 py-1 text-white">en Behance</span>
+                </h2>
+                <span className="font-mono text-xs font-bold uppercase tracking-widest text-muted-foreground">
+                  {service.more.length} proyectos
+                </span>
+              </div>
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {service.more.map((item) => (
+                  <a
+                    key={item.id}
+                    href={`https://www.behance.net/gallery/${item.id}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group block overflow-hidden border-2 border-foreground bg-card transition-all duration-300 hover:translate-y-[-4px] hover:shadow-[8px_8px_0px_0px_var(--brutal-lime)]"
+                  >
+                    <div className="relative aspect-[808/632] overflow-hidden border-b-2 border-foreground bg-secondary">
+                      <img
+                        src={item.cover}
+                        alt={item.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="flex items-center justify-between gap-3 px-4 py-3">
+                      <span className="font-mono text-sm font-bold uppercase tracking-wide">{item.title}</span>
+                      <ArrowRight className="h-4 w-4 flex-shrink-0 text-brutal-lime transition-transform duration-300 group-hover:translate-x-1" />
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
+
           <div className="mt-12 flex flex-col items-start justify-between gap-6 border-2 border-foreground bg-[#FFC224] p-8 text-[#110f0c] shadow-[8px_8px_0px_0px_var(--brutal-lime)] md:flex-row md:items-center md:p-10">
             <div>
               <h2 className="mb-2 text-[28px] leading-[32px] md:text-[36px] md:leading-[38px]">{service.cta}</h2>
