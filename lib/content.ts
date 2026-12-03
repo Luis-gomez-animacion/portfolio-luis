@@ -423,7 +423,7 @@ export const services: Service[] = [
     description:
       "Modelado, rigging y animación en Cinema 4D y Blender. Personajes, dioramas y contenido para YouTube, VR e instalaciones.",
     image: "/services/animacion-3d.png",
-    video: "/videos/coloso-mueve-planetas.mp4",
+    video: "/videos/portadas/animacion-3d.mp4",
     bgColor: "bg-[#6366F1]",
     accent: "#6366F1",
     titleFg: "#f3efe3",
