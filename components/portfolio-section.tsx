@@ -13,7 +13,7 @@ export function PortfolioSection() {
       year: "2024",
       bgColor: "bg-[#0F766E]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/dioramas.mp4",
+      video: "/previews/videos/dioramas.mp4",
     },
     {
       title: "Motion Explainer - Cut Out Animation",
@@ -25,7 +25,7 @@ export function PortfolioSection() {
       year: "2024",
       bgColor: "bg-[#1769FF]",
       link: "https://www.behance.net/gallery/227310537/Motion-splainer_cut-out",
-      video: "/videos/motion-explainer.mp4",
+      video: "/previews/videos/motion-explainer.mp4",
     },
     {
       title: "Dealidad 360 - Mafalda",
@@ -37,7 +37,7 @@ export function PortfolioSection() {
       year: "Actual",
       bgColor: "bg-[#6366F1]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/mafalda.mp4",
+      video: "/previews/videos/mafalda.mp4",
       highlight: true,
     },
     {
@@ -52,7 +52,7 @@ export function PortfolioSection() {
       link: "https://www.youtube.com/watch?v=RFeovX89H30",
       isYoutube: true,
       stats: "+4M Suscriptores",
-      video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRUEBA_HORNSTRAOMP_V1_2-sJTqd6vkLPRHSX7nKeX7S2pWoyDr5J.mp4",
+      video: "/previews/videos/hornstromp.mp4",
     },
     {
       title: "Workshop Blender - Multiversos",
@@ -64,7 +64,7 @@ export function PortfolioSection() {
       year: "2026",
       bgColor: "bg-[#8B5CF6]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/taller-blender-multiversos.mp4",
+      video: "/previews/videos/taller-blender-multiversos.mp4",
     },
     {
       title: "Rumbo - Spot Motion 3D",
@@ -76,7 +76,7 @@ export function PortfolioSection() {
       year: "2026",
       bgColor: "bg-[#2F81F7]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/rumbo-motion3d.mp4",
+      video: "/previews/videos/rumbo-motion3d.mp4",
     },
     {
       title: "Santo Inferno - Spot animado",
@@ -88,7 +88,7 @@ export function PortfolioSection() {
       year: "2025",
       bgColor: "bg-[#FF6B7A]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/santo-inferno.mp4",
+      video: "/previews/videos/santo-inferno.mp4",
     },
     {
       title: "Glitch - Animación de personaje",
@@ -100,7 +100,7 @@ export function PortfolioSection() {
       year: "2026",
       bgColor: "bg-[#10B981]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/glitch.mp4",
+      video: "/previews/videos/glitch.mp4",
     },
     {
       title: "Corrección de color - Gato",
@@ -112,7 +112,7 @@ export function PortfolioSection() {
       year: "2024",
       bgColor: "bg-[#FFC224]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/correccion-color-gato.mp4",
+      video: "/previews/videos/correccion-color-gato.mp4",
     },
     {
       title: "Ogilvy - Bimbo",
@@ -176,7 +176,7 @@ export function PortfolioSection() {
       year: "2026",
       bgColor: "bg-[#D6249F]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/motion3d-openshow.mp4",
+      video: "/previews/videos/motion3d-openshow.mp4",
     },
     {
       title: "Motion 3D - Vertical Fuxia",
@@ -188,7 +188,7 @@ export function PortfolioSection() {
       year: "2026",
       bgColor: "bg-[#D6249F]",
       link: "https://www.behance.net/luisanimador",
-      video: "/videos/motion3d-vertical.mp4",
+      video: "/previews/videos/motion3d-vertical.mp4",
     },
     {
       title: "Cortometraje Pulcro",

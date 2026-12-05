@@ -47,7 +47,7 @@ export const projects: Project[] = [
     role: "Animador de personajes",
     tools: ["Moho Pro", "After Effects", "Premiere Pro"],
     year: "Actual",
-    video: "/videos/mafalda.mp4",
+    video: "/previews/videos/mafalda.mp4",
     link: "https://www.behance.net/luisanimador",
   },
   {
@@ -59,7 +59,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["Moho Pro"],
     year: "2025",
-    video: "/videos/animacion-2d/GOMEZ-MANOTAZO-CAN2AP-NOCHE.mp4",
+    video: "/previews/videos/animacion-2d/GOMEZ-MANOTAZO-CAN2AP-NOCHE.mp4",
   },
   {
     slug: "motion-explainer",
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     role: "Animador 2D / Motion Designer",
     tools: ["After Effects", "Illustrator", "Photoshop"],
     year: "2024",
-    video: "/videos/motion-explainer.mp4",
+    video: "/previews/videos/motion-explainer.mp4",
     link: "https://www.behance.net/gallery/227310537/Motion-splainer_cut-out",
   },
   {
@@ -82,7 +82,7 @@ export const projects: Project[] = [
     role: "Animador 3D",
     tools: ["Cinema 4D"],
     year: "2025",
-    video: "/videos/coloso-mueve-planetas.mp4",
+    video: "/previews/videos/coloso-mueve-planetas.mp4",
   },
   {
     slug: "dioramas",
@@ -93,7 +93,7 @@ export const projects: Project[] = [
     role: "Animador 3D / Director",
     tools: ["Blender", "Unity / VR", "After Effects", "Diseño Sonoro"],
     year: "2024",
-    video: "/videos/dioramas.mp4",
+    video: "/previews/videos/dioramas.mp4",
     link: "https://www.behance.net/luisanimador",
   },
   {
@@ -106,7 +106,7 @@ export const projects: Project[] = [
     tools: ["Blender", "After Effects", "Audition", "Illustrator"],
     year: "2021 — Presente",
     video:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/PRUEBA_HORNSTRAOMP_V1_2-sJTqd6vkLPRHSX7nKeX7S2pWoyDr5J.mp4",
+      "/previews/videos/hornstromp.mp4",
     link: "https://www.youtube.com/watch?v=RFeovX89H30",
     isYoutube: true,
   },
@@ -158,7 +158,7 @@ export const projects: Project[] = [
     role: "Animador 3D / Motion Designer",
     tools: ["Blender", "After Effects"],
     year: "2026",
-    video: "/videos/motion3d-openshow.mp4",
+    video: "/previews/videos/motion3d-openshow.mp4",
     link: "https://www.behance.net/luisanimador",
   },
   {
@@ -170,7 +170,7 @@ export const projects: Project[] = [
     role: "Animador 3D / Motion Designer",
     tools: ["Blender", "After Effects"],
     year: "2026",
-    video: "/videos/motion3d-vertical.mp4",
+    video: "/previews/videos/motion3d-vertical.mp4",
     link: "https://www.behance.net/luisanimador",
   },
   {
@@ -182,7 +182,7 @@ export const projects: Project[] = [
     role: "Editor / Colorista",
     tools: ["Premiere Pro", "DaVinci Resolve"],
     year: "2024",
-    video: "/services/postproduccion-secuencia-07.mp4",
+    video: "/previews/services/postproduccion-secuencia-07.mp4",
   },
   {
     slug: "pulcro",
@@ -219,7 +219,7 @@ export const projects: Project[] = [
     role: "Tallerista / Animador 3D / Editor",
     tools: ["Blender", "After Effects", "Premiere Pro"],
     year: "2026",
-    video: "/videos/taller-blender-multiversos.mp4",
+    video: "/previews/videos/taller-blender-multiversos.mp4",
   },
   {
     slug: "rumbo",
@@ -230,7 +230,7 @@ export const projects: Project[] = [
     role: "Motion Designer",
     tools: ["Blender", "After Effects"],
     year: "2026",
-    video: "/videos/rumbo-motion3d.mp4",
+    video: "/previews/videos/rumbo-motion3d.mp4",
   },
   {
     slug: "santo-inferno",
@@ -241,7 +241,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["After Effects"],
     year: "2025",
-    video: "/videos/santo-inferno.mp4",
+    video: "/previews/videos/santo-inferno.mp4",
   },
   {
     slug: "glitch",
@@ -252,7 +252,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["After Effects"],
     year: "2026",
-    video: "/videos/glitch.mp4",
+    video: "/previews/videos/glitch.mp4",
   },
   {
     slug: "el-tesoro",
@@ -263,7 +263,7 @@ export const projects: Project[] = [
     role: "Director / Animador",
     tools: ["Storyboard", "After Effects"],
     year: "2024",
-    video: "/videos/el-tesoro.mp4",
+    video: "/previews/videos/el-tesoro.mp4",
   },
   {
     slug: "baby-mogul",
@@ -274,7 +274,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["After Effects"],
     year: "2025",
-    video: "/videos/baby-mogul.mp4",
+    video: "/previews/videos/baby-mogul.mp4",
   },
   {
     slug: "reel-frame-by-frame",
@@ -285,7 +285,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["Adobe Animate"],
     year: "2025",
-    video: "/videos/reel-frame-by-frame.mp4",
+    video: "/previews/videos/reel-frame-by-frame.mp4",
   },
   {
     slug: "amabar",
@@ -296,7 +296,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["After Effects"],
     year: "2025",
-    video: "/videos/amabar.mp4",
+    video: "/previews/videos/amabar.mp4",
   },
   {
     slug: "tomato",
@@ -307,7 +307,7 @@ export const projects: Project[] = [
     role: "Animador 2D",
     tools: ["Adobe Animate"],
     year: "2023",
-    video: "/videos/tomato.mp4",
+    video: "/previews/videos/tomato.mp4",
   },
   {
     slug: "eclipse-astronautas",
@@ -318,7 +318,7 @@ export const projects: Project[] = [
     role: "Animador / Compositor",
     tools: ["After Effects"],
     year: "2025",
-    video: "/videos/eclipse-astronautas.mp4",
+    video: "/previews/videos/eclipse-astronautas.mp4",
   },
   {
     slug: "color-gato",
@@ -329,7 +329,7 @@ export const projects: Project[] = [
     role: "Colorista",
     tools: ["DaVinci Resolve"],
     year: "2024",
-    video: "/videos/correccion-color-gato.mp4",
+    video: "/previews/videos/correccion-color-gato.mp4",
   },
   {
     slug: "concept-exterior",
@@ -485,7 +485,7 @@ export const services: Service[] = [
     description:
       "Edición, color y VFX. De la mesa de corte a la entrega, con archivos pesados y fechas que no se mueven.",
     image: "/services/vfx-sfx.png",
-    video: "/videos/gato-color-portada.mp4",
+    video: "/previews/videos/gato-color-portada.mp4",
     bgColor: "bg-[#FFC224]",
     accent: "#FFC224",
     titleFg: "#110f0c",
